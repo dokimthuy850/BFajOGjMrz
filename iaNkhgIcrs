@@ -1,0 +1,11 @@
+import random
+
+def generate_random_code():
+    code_length = random.randint(10, 20)
+    code = ""
+    for _ in range(code_length):
+        code += chr(random.randint(65, 90))
+    return code
+
+random_code = generate_random_code()
+print(random_code)
